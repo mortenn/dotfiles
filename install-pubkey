@@ -23,6 +23,6 @@ if [ ! -e .ssh/authorized_keys ]; then
 	chmod 600 .ssh/authorized_keys
 fi
 
-install-key desktop.pub
 install-key holo.pub
 install-key yoimiya.pub
+install-key megumin.pub
