@@ -24,7 +24,5 @@ if [ ! -e .ssh/authorized_keys ]; then
 fi
 
 install-key desktop.pub
-install-key work.pub
-install-key laptop.pub
 install-key holo.pub
 install-key yoimiya.pub
